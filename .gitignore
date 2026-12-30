@@ -1,0 +1,17 @@
+# Build output
+dist/
+.astro/
+
+# Dependencies
+node_modules/
+
+# Environment & local state
+.env
+.env.*
+!.env.example
+.wrangler/
+
+# Logs & OS
+npm-debug.log*
+.DS_Store
+Thumbs.db
